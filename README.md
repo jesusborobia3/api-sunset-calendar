@@ -6,6 +6,8 @@ version pages every week and publishes the sunset dates as:
 - `calendar.ics`: subscribe from Google Calendar, Outlook or Apple Calendar and the dates show up on their own.
 - `data/versions.json`: one record per version, with release date, sunset date, precision and source URL.
 - `data/status.json`: which sources were read correctly on the last run.
+- A web page with the upcoming sunsets, a filter by API, one `.ics` per API (`ics/<api>.ics`) and an RSS feed
+  (`feed.xml`) that gets an item each time a sunset date first appears or changes.
 
 ## Sources
 
@@ -30,15 +32,18 @@ The official page always wins. Each record links to it, along with the date it w
 
 ```
 python -m asc.build .     # fetch, parse, write data/ and calendar.ics
+python -m asc.site .      # build the static site in site/
 python -m pytest -q       # parsers are tested on saved page fixtures
 ```
+
+GitHub Actions runs this every Monday (`weekly.yml`) and redeploys the site on every push (`pages.yml`).
 
 - If a source fails (network, or a page redesign that the parser no longer understands), last week's records for that source are kept and `status.json` says so.
 - Versions that drop off an official page after they retire are kept as history, with `removed_from_source`.
 
 ## Roadmap
 
-Static web page with the upcoming sunsets, more sources (Meta, Pinterest, TikTok), a weekly GitHub Actions run, and a GitHub Action that finds pinned versions in your code and warns before they retire.
+More sources (Meta, Pinterest, TikTok) and a GitHub Action that finds pinned versions in your code and warns before they retire.
 
 ## License
 

@@ -28,9 +28,18 @@ def collect(previous, fetcher=fetch, today=None):
     for sid, (url, parser) in sources.SOURCES.items():
         try:
             got = parser(flatten(fetcher(url)))
+            prev_v = {o["version"]: o for o in prev_by_src.get(sid, [])}
             for e in got:
                 e["source_id"] = sid
                 e["checked"] = today.isoformat()
+                # When was this sunset date (or its absence) first seen? Feeds the RSS.
+                o = prev_v.get(e["version"])
+                if o and o.get("sunset") == e["sunset"] and o.get("sunset_seen"):
+                    e["sunset_seen"] = o["sunset_seen"]
+                else:
+                    e["sunset_seen"] = today.isoformat()
+                    if o and o.get("sunset") and o.get("sunset") != e["sunset"]:
+                        e["previous_sunset"] = o["sunset"]
             # Retired versions drop off the official page: keep them as history.
             current = {e["version"] for e in got}
             for old in prev_by_src.get(sid, []):

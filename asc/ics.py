@@ -26,9 +26,9 @@ def uid(e):
     return f"{e['platform']}-{e['api']}-{e['version']}".lower().replace(" ", "-") + "@api-sunset-calendar"
 
 
-def render(entries, stamp="20260101T000000Z"):
+def render(entries, stamp="20260101T000000Z", name="API version sunsets"):
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", f"PRODID:{PRODID}", "CALSCALE:GREGORIAN",
-             "X-WR-CALNAME:API version sunsets", "REFRESH-INTERVAL;VALUE=DURATION:P1D"]
+             f"X-WR-CALNAME:{_esc(name)}", "REFRESH-INTERVAL;VALUE=DURATION:P1D"]
     for e in entries:
         if not e.get("sunset"):
             continue
