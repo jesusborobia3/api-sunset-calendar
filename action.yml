@@ -1,0 +1,55 @@
+name: API sunset check
+description: Find API versions pinned in your code (Shopify, Google Ads, LinkedIn, GitHub, Klaviyo...) and warn before they retire.
+author: api-sunset-calendar
+branding:
+  icon: calendar
+  color: orange
+inputs:
+  path:
+    description: Folder to scan.
+    default: "."
+  warn-days:
+    description: Warn when a pinned version retires within this many days.
+    default: "90"
+  fail-days:
+    description: Fail when a pinned version is retired or retires within this many days. -1 never fails.
+    default: "0"
+  exclude:
+    description: Comma-separated paths to skip (node_modules, vendor, dist and build are always skipped).
+    default: ""
+  data-url:
+    description: Optional URL of a versions.json to use instead of the copy bundled with this action.
+    default: ""
+outputs:
+  found:
+    description: Number of pinned versions found.
+    value: ${{ steps.check.outputs.found }}
+  errors:
+    description: Pinned versions that are retired or within fail-days.
+    value: ${{ steps.check.outputs.errors }}
+  warnings:
+    description: Pinned versions within warn-days.
+    value: ${{ steps.check.outputs.warnings }}
+runs:
+  using: composite
+  steps:
+    - id: check
+      shell: bash
+      env:
+        ASC_PATH: ${{ inputs.path }}
+        ASC_WARN: ${{ inputs.warn-days }}
+        ASC_FAIL: ${{ inputs.fail-days }}
+        ASC_EXCLUDE: ${{ inputs.exclude }}
+        ASC_DATA_URL: ${{ inputs.data-url }}
+      run: |
+        data="$GITHUB_ACTION_PATH/data/versions.json"
+        if [ -n "$ASC_DATA_URL" ]; then
+          if curl -fsSL "$ASC_DATA_URL" -o "$RUNNER_TEMP/asc-versions.json"; then
+            data="$RUNNER_TEMP/asc-versions.json"
+          else
+            echo "::warning::Could not download $ASC_DATA_URL, using the bundled data"
+          fi
+        fi
+        # Run the file by path so nothing in the scanned repo can shadow it.
+        python3 "$GITHUB_ACTION_PATH/asc/check.py" "$ASC_PATH" \
+          --data "$data" --warn-days "$ASC_WARN" --fail-days "$ASC_FAIL" --exclude "$ASC_EXCLUDE"
