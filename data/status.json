@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T19:38:30+00:00",
+ "generated": "2026-11-29T21:50:11+00:00",
  "sources": {
   "google_ads": {
    "ok": true,
@@ -19,6 +19,26 @@
   "github": {
    "ok": true,
    "count": 2,
+   "checked": "2026-11-29"
+  },
+  "ad_manager": {
+   "ok": true,
+   "count": 4,
+   "checked": "2026-11-29"
+  },
+  "klaviyo": {
+   "ok": true,
+   "count": 8,
+   "checked": "2026-11-29"
+  },
+  "dv360": {
+   "ok": true,
+   "count": 4,
+   "checked": "2026-11-29"
+  },
+  "cm360": {
+   "ok": true,
+   "count": 1,
    "checked": "2026-11-29"
   }
  }

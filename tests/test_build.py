@@ -9,6 +9,10 @@ PAGES = {
     sources.SHOPIFY_URL: "shopify.txt",
     sources.LINKEDIN_URL: "linkedin.txt",
     sources.GITHUB_URL: "github.txt",
+    sources.AD_MANAGER_URL: "ad_manager.txt",
+    sources.KLAVIYO_URL: "klaviyo.txt",
+    sources.DV360_URL: "dv360.txt",
+    sources.CM360_URL: "cm360.txt",
 }
 
 
@@ -70,3 +74,11 @@ def test_versions_that_leave_the_page_are_kept_as_history():
     again, _ = build.collect(entries, fetcher=fake_fetch(), today=date(2026, 12, 6))
     (v22,) = [e for e in again if e["version"] == "v22"]
     assert v22["removed_from_source"] == "2026-11-29"
+
+
+def test_ics_marks_policy_dates_as_expected():
+    entries, _ = build.collect([], fetcher=fake_fetch(), today=date(2026, 11, 29))
+    out = ics.render(entries).replace("\r\n ", "")
+    (ev,) = [b for b in out.split("BEGIN:VEVENT") if "Klaviyo API 2025-01-15" in b]
+    assert "computed from the vendor's published policy" in ev
+    assert "DTSTART;VALUE=DATE:20270115" in ev

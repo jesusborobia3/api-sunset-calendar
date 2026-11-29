@@ -32,7 +32,7 @@ def _entry(platform, api, version, sunset, precision, source, released=None, not
         "version": version,
         "released": released.isoformat() if released else None,
         "sunset": sunset.isoformat() if sunset else None,
-        "precision": precision,  # "day", "month" or "unscheduled"
+        "precision": precision,  # "day", "month", "rule" (computed from a published policy) or "unscheduled"
         "source": source,
         "note": note,
     }
@@ -129,9 +129,111 @@ def github(text):
     return out
 
 
+AD_MANAGER_URL = "https://developers.google.com/static/ad-manager/downloads/api-schedule.csv"
+AD_MANAGER_PAGE = "https://developers.google.com/ad-manager/api/deprecation"
+
+
+def ad_manager(text):
+    """Google's own CSV with exact dates (the page only gives months)."""
+    if "version,releaseDate,deprecationDate,sunsetDate" not in text:
+        raise ValueError("ad_manager: CSV header changed")
+    pat = re.compile(r"\b(v20\d{4}),(\d{4}-\d\d-\d\d),(\d{4}-\d\d-\d\d),(\d{4}-\d\d-\d\d)")
+    out = [_entry("Google", "Google Ad Manager API", v, date.fromisoformat(sun), "day",
+                  AD_MANAGER_PAGE, released=date.fromisoformat(rel),
+                  note=f"Deprecated from {dep}. Dates from Google's api-schedule.csv")
+           for v, rel, dep, sun in pat.findall(text)]
+    if not out:
+        raise ValueError("ad_manager: no versions parsed")
+    return out
+
+
+KLAVIYO_URL = "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy"
+KLAVIYO_RULE = "Retired 2 years after release"
+
+
+def _add_years(d, n):
+    try:
+        return d.replace(year=d.year + n)
+    except ValueError:  # 29 February
+        return d.replace(year=d.year + n, day=28)
+
+
+def klaviyo(text):
+    """Klaviyo publishes a rule, not a table: sunset = release + 2 years.
+
+    The revisions come from the docs version picker, which lists the
+    revisions that are still live."""
+    if KLAVIYO_RULE not in text:
+        raise ValueError("klaviyo: policy text changed")
+    start = text.find("Search the docs")
+    end = text.find("Changelog", start)
+    if start < 0 or end < 0:
+        raise ValueError("klaviyo: version picker not found")
+    out = {}
+    for v in re.findall(r"\bv(20\d\d-\d\d-\d\d)\b(?!\.pre)", text[start:end]):
+        rel = date.fromisoformat(v)
+        out[v] = _entry("Klaviyo", "Klaviyo API", v, _add_years(rel, 2), "rule", KLAVIYO_URL,
+                        released=rel,
+                        note="Computed from Klaviyo's policy (retired 2 years after release). "
+                             "Header revision: " + v)
+    if not out:
+        raise ValueError("klaviyo: no revisions parsed")
+    return list(out.values())
+
+
+DV360_URL = "https://developers.google.com/display-video/api/deprecations"
+
+
+def dv360(text):
+    start = text.find("API Version Release Date Deprecation Date Sunset Date")
+    if start < 0:
+        raise ValueError("dv360: table not found")
+    end = text.find("Feature Deprecations", start)
+    chunk = text[start:end if end > 0 else start + 2000]
+    rows = re.split(r"\s(?=v\d+ )", " " + chunk)
+    out = []
+    for row in rows:
+        m = re.match(rf"\s*(v\d+) ({DAY_DATE})((?: {DAY_DATE}){{0,2}})", row)
+        if not m:
+            continue
+        v, rel, rest = m.groups()
+        later = re.findall(DAY_DATE, rest)
+        sun = parse_day(later[1]) if len(later) == 2 else None
+        out.append(_entry("Google", "Display & Video 360 API", v, sun,
+                          "day" if sun else "unscheduled", DV360_URL, released=parse_day(rel),
+                          note=f"Deprecated {parse_day(later[0]).isoformat()}" if later else ""))
+    if not out:
+        raise ValueError("dv360: no versions parsed")
+    return out
+
+
+CM360_URL = "https://developers.google.com/doubleclick-advertisers/deprecation"
+
+
+def cm360(text):
+    start = text.find("API Version Deprecation Date Sunset Date")
+    if start < 0:
+        raise ValueError("cm360: table not found")
+    chunk = text[start:start + 1500]
+    cell = rf"(?:{DAY_DATE}|Not yet announced)"
+    out = []
+    for v, dep, sun in re.findall(rf"\b(v\d+(?:\.\d+)?) ({cell}) ({cell})", chunk):
+        sd = parse_day(sun) if sun != "Not yet announced" else None
+        out.append(_entry("Google", "Campaign Manager 360 API", v, sd,
+                          "day" if sd else "unscheduled", CM360_URL,
+                          note="" if dep == "Not yet announced" else "Deprecated " + parse_day(dep).isoformat()))
+    if not out:
+        raise ValueError("cm360: no versions parsed")
+    return out
+
+
 SOURCES = {
     "google_ads": (GOOGLE_ADS_URL, google_ads),
     "shopify": (SHOPIFY_URL, shopify),
     "linkedin": (LINKEDIN_URL, linkedin),
     "github": (GITHUB_URL, github),
+    "ad_manager": (AD_MANAGER_URL, ad_manager),
+    "klaviyo": (KLAVIYO_URL, klaviyo),
+    "dv360": (DV360_URL, dv360),
+    "cm360": (CM360_URL, cm360),
 }

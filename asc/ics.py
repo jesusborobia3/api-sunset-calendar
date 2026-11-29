@@ -35,8 +35,11 @@ def render(entries, stamp="20260101T000000Z"):
         d = date.fromisoformat(e["sunset"])
         tentative = e.get("precision") == "month"
         summary = f"{e['api']} {e['version']} sunset" + (" (some day this month)" if tentative else "")
+        rule = e.get("precision") == "rule"
         desc = (f"{e['api']} {e['version']} stops working on {e['sunset']}"
-                + (" or any day of that month" if tentative else "") + ". "
+                + (" or any day of that month" if tentative else "")
+                + (" (expected date, computed from the vendor's published policy)" if rule else "")
+                + ". "
                 + (e.get("note") or "") + f" Source: {e['source']}").strip()
         lines += ["BEGIN:VEVENT", f"UID:{uid(e)}", f"DTSTAMP:{stamp}",
                   f"DTSTART;VALUE=DATE:{d:%Y%m%d}",

@@ -47,6 +47,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-display-&-video-360-api-v1@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20230914
+DTEND;VALUE=DATE:20230915
+SUMMARY:Display & Video 360 API v1 sunset
+DESCRIPTION:Display & Video 360 API v1 stops working on 2023-09-14. Depreca
+ ted 2023-03-13 Source: https://developers.google.com/display-video/api/dep
+ recations
+URL:https://developers.google.com/display-video/api/deprecations
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:linkedin-linkedin-marketing-api-202209@api-sunset-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20230915
@@ -113,6 +126,19 @@ DESCRIPTION:LinkedIn Marketing API 202308 stops working on 2024-08-16. Head
  edin/marketing/integrations/migrations
 URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
  tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-display-&-video-360-api-v2@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20240903
+DTEND;VALUE=DATE:20240904
+SUMMARY:Display & Video 360 API v2 sunset
+DESCRIPTION:Display & Video 360 API v2 stops working on 2024-09-03. Depreca
+ ted 2024-02-15 Source: https://developers.google.com/display-video/api/dep
+ recations
+URL:https://developers.google.com/display-video/api/deprecations
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -309,6 +335,19 @@ DESCRIPTION:LinkedIn Marketing API 202409 stops working on 2025-09-15. Head
  edin/marketing/integrations/migrations
 URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
  tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-display-&-video-360-api-v3@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251007
+DTEND;VALUE=DATE:20251008
+SUMMARY:Display & Video 360 API v3 sunset
+DESCRIPTION:Display & Video 360 API v3 stops working on 2025-10-07. Depreca
+ ted 2025-04-02 Source: https://developers.google.com/display-video/api/dep
+ recations
+URL:https://developers.google.com/display-video/api/deprecations
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -534,6 +573,35 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-google-ad-manager-api-v202511@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Google Ad Manager API v202511 sunset
+DESCRIPTION:Google Ad Manager API v202511 stops working on 2026-11-30. Depr
+ ecated from 2026-08-31. Dates from Google's api-schedule.csv Source: https
+ ://developers.google.com/ad-manager/api/deprecation
+URL:https://developers.google.com/ad-manager/api/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2025-01-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Klaviyo API 2025-01-15 sunset
+DESCRIPTION:Klaviyo API 2025-01-15 stops working on 2027-01-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2025-01-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:linkedin-linkedin-marketing-api-202601@api-sunset-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270115
@@ -588,6 +656,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-google-ad-manager-api-v202602@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Google Ad Manager API v202602 sunset
+DESCRIPTION:Google Ad Manager API v202602 stops working on 2027-02-26. Depr
+ ecated from 2026-11-30. Dates from Google's api-schedule.csv Source: https
+ ://developers.google.com/ad-manager/api/deprecation
+URL:https://developers.google.com/ad-manager/api/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:linkedin-linkedin-marketing-api-202603@api-sunset-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270316
@@ -598,6 +679,22 @@ DESCRIPTION:LinkedIn Marketing API 202603 stops working on 2027-03-16. Head
  edin/marketing/integrations/migrations
 URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
  tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2025-04-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Klaviyo API 2025-04-15 sunset
+DESCRIPTION:Klaviyo API 2025-04-15 stops working on 2027-04-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2025-04-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -656,6 +753,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-google-ad-manager-api-v202605@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:Google Ad Manager API v202605 sunset
+DESCRIPTION:Google Ad Manager API v202605 stops working on 2027-05-28. Depr
+ ecated from 2027-02-26. Dates from Google's api-schedule.csv Source: https
+ ://developers.google.com/ad-manager/api/deprecation
+URL:https://developers.google.com/ad-manager/api/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:linkedin-linkedin-marketing-api-202606@api-sunset-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270615
@@ -666,6 +776,22 @@ DESCRIPTION:LinkedIn Marketing API 202606 stops working on 2027-06-15. Head
  edin/marketing/integrations/migrations
 URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
  tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2025-07-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:Klaviyo API 2025-07-15 sunset
+DESCRIPTION:Klaviyo API 2025-07-15 stops working on 2027-07-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2025-07-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -724,6 +850,19 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:google-google-ad-manager-api-v202608@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Google Ad Manager API v202608 sunset
+DESCRIPTION:Google Ad Manager API v202608 stops working on 2027-08-31. Depr
+ ecated from 2027-05-28. Dates from Google's api-schedule.csv Source: https
+ ://developers.google.com/ad-manager/api/deprecation
+URL:https://developers.google.com/ad-manager/api/deprecation
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:linkedin-linkedin-marketing-api-202609@api-sunset-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20270915
@@ -734,6 +873,22 @@ DESCRIPTION:LinkedIn Marketing API 202609 stops working on 2027-09-15. Head
  edin/marketing/integrations/migrations
 URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
  tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2025-10-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Klaviyo API 2025-10-15 sunset
+DESCRIPTION:Klaviyo API 2025-10-15 stops working on 2027-10-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2025-10-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -792,6 +947,22 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2026-01-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:Klaviyo API 2026-01-15 sunset
+DESCRIPTION:Klaviyo API 2026-01-15 stops working on 2028-01-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2026-01-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:shopify-shopify-admin-&-storefront-api-2027-01@api-sunset-calendar
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20280116
@@ -814,6 +985,54 @@ DESCRIPTION:GitHub REST API 2022-11-28 stops working on 2028-03-10. Header
  X-GitHub-Api-Version: 2022-11-28 Source: https://docs.github.com/en/rest/a
  bout-the-rest-api/api-versions
 URL:https://docs.github.com/en/rest/about-the-rest-api/api-versions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2026-04-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280415
+DTEND;VALUE=DATE:20280416
+SUMMARY:Klaviyo API 2026-04-15 sunset
+DESCRIPTION:Klaviyo API 2026-04-15 stops working on 2028-04-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2026-04-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2026-07-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280715
+DTEND;VALUE=DATE:20280716
+SUMMARY:Klaviyo API 2026-07-15 sunset
+DESCRIPTION:Klaviyo API 2026-07-15 stops working on 2028-07-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2026-07-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:klaviyo-klaviyo-api-2026-10-15@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+SUMMARY:Klaviyo API 2026-10-15 sunset
+DESCRIPTION:Klaviyo API 2026-10-15 stops working on 2028-10-15 (expected da
+ te\, computed from the vendor's published policy). Computed from Klaviyo's
+  policy (retired 2 years after release). Header revision: 2026-10-15 Sourc
+ e: https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
+URL:https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_p
+ olicy
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

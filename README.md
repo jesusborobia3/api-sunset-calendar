@@ -7,7 +7,7 @@ version pages every week and publishes the sunset dates as:
 - `data/versions.json`: one record per version, with release date, sunset date, precision and source URL.
 - `data/status.json`: which sources were read correctly on the last run.
 
-## Sources (piece 1)
+## Sources
 
 | Platform | API | Official page | Notes |
 |---|---|---|---|
@@ -15,6 +15,14 @@ version pages every week and publishes the sunset dates as:
 | Shopify | Admin & Storefront API | [versioning](https://shopify.dev/docs/api/usage/versioning) | After the date Shopify doesn't fail: it silently answers with the oldest supported version. |
 | LinkedIn | Marketing API | [migrations](https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations) | `Linkedin-Version: YYYYMM`, monthly releases. |
 | GitHub | REST API | [api-versions](https://docs.github.com/en/rest/about-the-rest-api/api-versions) | `X-GitHub-Api-Version`. |
+| Google | Ad Manager API | [deprecation](https://developers.google.com/ad-manager/api/deprecation) | Read from Google's own `api-schedule.csv`, which has exact days (the page only gives months). |
+| Klaviyo | Klaviyo API | [versioning policy](https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy) | No table: Klaviyo retires each revision 2 years after release. Dates are computed from that rule (`precision: "rule"`), and the parser fails if the policy text changes. |
+| Google | Display & Video 360 API | [deprecations](https://developers.google.com/display-video/api/deprecations) | Includes past sunsets (v1 to v3) as history. |
+| Google | Campaign Manager 360 API | [deprecation](https://developers.google.com/doubleclick-advertisers/deprecation) | Only v5 is listed today, with no sunset announced. |
+
+`precision` is `day`, `month` (month-only date, shown as a tentative event on the 1st), `rule` (computed from a published policy) or `unscheduled`.
+
+Not covered yet: Meta Graph/Marketing API (the changelog page doesn't load without a browser), Pinterest (rendered with JavaScript) and Microsoft Advertising (no sunset table). PRs welcome.
 
 The official page always wins. Each record links to it, along with the date it was last read.
 
@@ -30,7 +38,7 @@ python -m pytest -q       # parsers are tested on saved page fixtures
 
 ## Roadmap
 
-Static web page with the upcoming sunsets, more sources (Meta Graph/Marketing API, Klaviyo, Pinterest, Microsoft Advertising), a weekly GitHub Actions run, and a GitHub Action that finds pinned versions in your code and warns before they retire.
+Static web page with the upcoming sunsets, more sources (Meta, Pinterest, TikTok), a weekly GitHub Actions run, and a GitHub Action that finds pinned versions in your code and warns before they retire.
 
 ## License
 

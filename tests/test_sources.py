@@ -59,3 +59,51 @@ def test_github_unscheduled_has_no_date():
 def test_parsers_fail_loudly_on_changed_page(name):
     with pytest.raises(ValueError):
         sources.SOURCES[name][1]("Totally redesigned page with nothing useful")
+
+
+def test_ad_manager_csv_exact_dates():
+    got = by_version(sources.ad_manager(load("ad_manager.txt")))
+    assert set(got) == {"v202511", "v202602", "v202605", "v202608"}
+    assert got["v202511"]["sunset"] == "2026-11-30"
+    assert got["v202602"]["released"] == "2026-02-19"
+    assert "2026-11-30" in got["v202602"]["note"]  # deprecation date kept in the note
+
+
+def test_klaviyo_sunset_is_release_plus_two_years():
+    got = by_version(sources.klaviyo(load("klaviyo.txt")))
+    assert got["2025-01-15"]["sunset"] == "2027-01-15"
+    assert got["2026-10-15"]["sunset"] == "2028-10-15"
+    assert all(e["precision"] == "rule" for e in got.values())
+    assert not any(v.endswith(".pre") for v in got)
+    assert "2023-06-15" not in got  # only the picker, not the examples in the text
+
+
+def test_klaviyo_leap_day():
+    assert sources._add_years(sources.date(2028, 2, 29), 2) == sources.date(2030, 2, 28)
+
+
+def test_klaviyo_fails_if_policy_changes():
+    text = load("klaviyo.txt").replace(sources.KLAVIYO_RULE, "Retired 18 months after release")
+    with pytest.raises(ValueError):
+        sources.klaviyo(text)
+
+
+def test_dv360_latest_has_no_sunset():
+    got = by_version(sources.dv360(load("dv360.txt")))
+    assert got["v4"]["sunset"] is None and got["v4"]["precision"] == "unscheduled"
+    assert got["v3"]["released"] == "2023-10-31"
+    assert got["v3"]["sunset"] == "2025-10-07"
+    assert got["v1"]["sunset"] == "2023-09-14"
+
+
+def test_cm360_not_yet_announced():
+    (e,) = sources.cm360(load("cm360.txt"))
+    assert e["version"] == "v5" and e["sunset"] is None
+
+
+def test_cm360_announced_row():
+    text = ("API Version Deprecation Date Sunset Date v5 Not yet announced Not yet announced "
+            "v4 March 3, 2026 October 6, 2026")
+    got = by_version(sources.cm360(text))
+    assert got["v4"]["sunset"] == "2026-10-06"
+    assert got["v4"]["note"] == "Deprecated 2026-03-03"

@@ -36,6 +36,18 @@
   "checked": "2026-11-29"
  },
  {
+  "platform": "Google",
+  "api": "Display & Video 360 API",
+  "version": "v1",
+  "released": "2020-03-09",
+  "sunset": "2023-09-14",
+  "precision": "day",
+  "source": "https://developers.google.com/display-video/api/deprecations",
+  "note": "Deprecated 2023-03-13",
+  "source_id": "dv360",
+  "checked": "2026-11-29"
+ },
+ {
   "platform": "LinkedIn",
   "api": "LinkedIn Marketing API",
   "version": "202209",
@@ -93,6 +105,18 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202308",
   "source_id": "linkedin",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Google",
+  "api": "Display & Video 360 API",
+  "version": "v2",
+  "released": "2022-12-06",
+  "sunset": "2024-09-03",
+  "precision": "day",
+  "source": "https://developers.google.com/display-video/api/deprecations",
+  "note": "Deprecated 2024-02-15",
+  "source_id": "dv360",
   "checked": "2026-11-29"
  },
  {
@@ -261,6 +285,18 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202409",
   "source_id": "linkedin",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Google",
+  "api": "Display & Video 360 API",
+  "version": "v3",
+  "released": "2023-10-31",
+  "sunset": "2025-10-07",
+  "precision": "day",
+  "source": "https://developers.google.com/display-video/api/deprecations",
+  "note": "Deprecated 2025-04-02",
+  "source_id": "dv360",
   "checked": "2026-11-29"
  },
  {
@@ -456,6 +492,30 @@
   "checked": "2026-11-29"
  },
  {
+  "platform": "Google",
+  "api": "Google Ad Manager API",
+  "version": "v202511",
+  "released": "2025-11-19",
+  "sunset": "2026-11-30",
+  "precision": "day",
+  "source": "https://developers.google.com/ad-manager/api/deprecation",
+  "note": "Deprecated from 2026-08-31. Dates from Google's api-schedule.csv",
+  "source_id": "ad_manager",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2025-01-15",
+  "released": "2025-01-15",
+  "sunset": "2027-01-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-01-15",
+  "source_id": "klaviyo",
+  "checked": "2026-11-29"
+ },
+ {
   "platform": "LinkedIn",
   "api": "LinkedIn Marketing API",
   "version": "202601",
@@ -504,6 +564,18 @@
   "checked": "2026-11-29"
  },
  {
+  "platform": "Google",
+  "api": "Google Ad Manager API",
+  "version": "v202602",
+  "released": "2026-02-19",
+  "sunset": "2027-02-26",
+  "precision": "day",
+  "source": "https://developers.google.com/ad-manager/api/deprecation",
+  "note": "Deprecated from 2026-11-30. Dates from Google's api-schedule.csv",
+  "source_id": "ad_manager",
+  "checked": "2026-11-29"
+ },
+ {
   "platform": "LinkedIn",
   "api": "LinkedIn Marketing API",
   "version": "202603",
@@ -513,6 +585,18 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202603",
   "source_id": "linkedin",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2025-04-15",
+  "released": "2025-04-15",
+  "sunset": "2027-04-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-04-15",
+  "source_id": "klaviyo",
   "checked": "2026-11-29"
  },
  {
@@ -564,6 +648,18 @@
   "checked": "2026-11-29"
  },
  {
+  "platform": "Google",
+  "api": "Google Ad Manager API",
+  "version": "v202605",
+  "released": "2026-05-20",
+  "sunset": "2027-05-28",
+  "precision": "day",
+  "source": "https://developers.google.com/ad-manager/api/deprecation",
+  "note": "Deprecated from 2027-02-26. Dates from Google's api-schedule.csv",
+  "source_id": "ad_manager",
+  "checked": "2026-11-29"
+ },
+ {
   "platform": "LinkedIn",
   "api": "LinkedIn Marketing API",
   "version": "202606",
@@ -573,6 +669,18 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202606",
   "source_id": "linkedin",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2025-07-15",
+  "released": "2025-07-15",
+  "sunset": "2027-07-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-07-15",
+  "source_id": "klaviyo",
   "checked": "2026-11-29"
  },
  {
@@ -624,6 +732,18 @@
   "checked": "2026-11-29"
  },
  {
+  "platform": "Google",
+  "api": "Google Ad Manager API",
+  "version": "v202608",
+  "released": "2026-08-19",
+  "sunset": "2027-08-31",
+  "precision": "day",
+  "source": "https://developers.google.com/ad-manager/api/deprecation",
+  "note": "Deprecated from 2027-05-28. Dates from Google's api-schedule.csv",
+  "source_id": "ad_manager",
+  "checked": "2026-11-29"
+ },
+ {
   "platform": "LinkedIn",
   "api": "LinkedIn Marketing API",
   "version": "202609",
@@ -633,6 +753,18 @@
   "source": "https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migrations",
   "note": "Header Linkedin-Version: 202609",
   "source_id": "linkedin",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2025-10-15",
+  "released": "2025-10-15",
+  "sunset": "2027-10-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2025-10-15",
+  "source_id": "klaviyo",
   "checked": "2026-11-29"
  },
  {
@@ -684,6 +816,18 @@
   "checked": "2026-11-29"
  },
  {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2026-01-15",
+  "released": "2026-01-15",
+  "sunset": "2028-01-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-01-15",
+  "source_id": "klaviyo",
+  "checked": "2026-11-29"
+ },
+ {
   "platform": "Shopify",
   "api": "Shopify Admin & Storefront API",
   "version": "2027-01",
@@ -708,6 +852,42 @@
   "checked": "2026-11-29"
  },
  {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2026-04-15",
+  "released": "2026-04-15",
+  "sunset": "2028-04-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-04-15",
+  "source_id": "klaviyo",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2026-07-15",
+  "released": "2026-07-15",
+  "sunset": "2028-07-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-07-15",
+  "source_id": "klaviyo",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Klaviyo",
+  "api": "Klaviyo API",
+  "version": "2026-10-15",
+  "released": "2026-10-15",
+  "sunset": "2028-10-15",
+  "precision": "rule",
+  "source": "https://developers.klaviyo.com/en/docs/api_versioning_and_deprecation_policy",
+  "note": "Computed from Klaviyo's policy (retired 2 years after release). Header revision: 2026-10-15",
+  "source_id": "klaviyo",
+  "checked": "2026-11-29"
+ },
+ {
   "platform": "GitHub",
   "api": "GitHub REST API",
   "version": "2026-03-10",
@@ -717,6 +897,30 @@
   "source": "https://docs.github.com/en/rest/about-the-rest-api/api-versions",
   "note": "Header X-GitHub-Api-Version: 2026-03-10",
   "source_id": "github",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Google",
+  "api": "Display & Video 360 API",
+  "version": "v4",
+  "released": "2025-03-27",
+  "sunset": null,
+  "precision": "unscheduled",
+  "source": "https://developers.google.com/display-video/api/deprecations",
+  "note": "",
+  "source_id": "dv360",
+  "checked": "2026-11-29"
+ },
+ {
+  "platform": "Google",
+  "api": "Campaign Manager 360 API",
+  "version": "v5",
+  "released": null,
+  "sunset": null,
+  "precision": "unscheduled",
+  "source": "https://developers.google.com/doubleclick-advertisers/deprecation",
+  "note": "",
+  "source_id": "cm360",
   "checked": "2026-11-29"
  }
 ]
