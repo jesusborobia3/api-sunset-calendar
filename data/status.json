@@ -1,0 +1,25 @@
+{
+ "generated": "2026-11-29T19:38:30+00:00",
+ "sources": {
+  "google_ads": {
+   "ok": true,
+   "count": 4,
+   "checked": "2026-11-29"
+  },
+  "shopify": {
+   "ok": true,
+   "count": 8,
+   "checked": "2026-11-29"
+  },
+  "linkedin": {
+   "ok": true,
+   "count": 46,
+   "checked": "2026-11-29"
+  },
+  "github": {
+   "ok": true,
+   "count": 2,
+   "checked": "2026-11-29"
+  }
+ }
+}

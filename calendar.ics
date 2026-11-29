@@ -1,0 +1,820 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//api-sunset-calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:API version sunsets
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202206@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20230615
+DTEND;VALUE=DATE:20230616
+SUMMARY:LinkedIn Marketing API 202206 sunset
+DESCRIPTION:LinkedIn Marketing API 202206 stops working on 2023-06-15. Head
+ er Linkedin-Version: 202206 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202207@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20230725
+DTEND;VALUE=DATE:20230726
+SUMMARY:LinkedIn Marketing API 202207 sunset
+DESCRIPTION:LinkedIn Marketing API 202207 stops working on 2023-07-25. Head
+ er Linkedin-Version: 202207 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202208@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20230816
+DTEND;VALUE=DATE:20230817
+SUMMARY:LinkedIn Marketing API 202208 sunset
+DESCRIPTION:LinkedIn Marketing API 202208 stops working on 2023-08-16. Head
+ er Linkedin-Version: 202208 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202209@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20230915
+DTEND;VALUE=DATE:20230916
+SUMMARY:LinkedIn Marketing API 202209 sunset
+DESCRIPTION:LinkedIn Marketing API 202209 stops working on 2023-09-15. Head
+ er Linkedin-Version: 202209 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202303@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20240315
+DTEND;VALUE=DATE:20240316
+SUMMARY:LinkedIn Marketing API 202303 sunset
+DESCRIPTION:LinkedIn Marketing API 202303 stops working on 2024-03-15. Head
+ er Linkedin-Version: 202303 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202304@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20240415
+DTEND;VALUE=DATE:20240416
+SUMMARY:LinkedIn Marketing API 202304 sunset
+DESCRIPTION:LinkedIn Marketing API 202304 stops working on 2024-04-15. Head
+ er Linkedin-Version: 202304 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202305@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20240617
+DTEND;VALUE=DATE:20240618
+SUMMARY:LinkedIn Marketing API 202305 sunset
+DESCRIPTION:LinkedIn Marketing API 202305 stops working on 2024-06-17. Head
+ er Linkedin-Version: 202305 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202308@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20240816
+DTEND;VALUE=DATE:20240817
+SUMMARY:LinkedIn Marketing API 202308 sunset
+DESCRIPTION:LinkedIn Marketing API 202308 stops working on 2024-08-16. Head
+ er Linkedin-Version: 202308 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202309@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20240916
+DTEND;VALUE=DATE:20240917
+SUMMARY:LinkedIn Marketing API 202309 sunset
+DESCRIPTION:LinkedIn Marketing API 202309 stops working on 2024-09-16. Head
+ er Linkedin-Version: 202309 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202310@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20241015
+DTEND;VALUE=DATE:20241016
+SUMMARY:LinkedIn Marketing API 202310 sunset
+DESCRIPTION:LinkedIn Marketing API 202310 stops working on 2024-10-15. Head
+ er Linkedin-Version: 202310 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202311@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20241115
+DTEND;VALUE=DATE:20241116
+SUMMARY:LinkedIn Marketing API 202311 sunset
+DESCRIPTION:LinkedIn Marketing API 202311 stops working on 2024-11-15. Head
+ er Linkedin-Version: 202311 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202306@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20241216
+DTEND;VALUE=DATE:20241217
+SUMMARY:LinkedIn Marketing API 202306 sunset
+DESCRIPTION:LinkedIn Marketing API 202306 stops working on 2024-12-16. Head
+ er Linkedin-Version: 202306 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202307@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20241216
+DTEND;VALUE=DATE:20241217
+SUMMARY:LinkedIn Marketing API 202307 sunset
+DESCRIPTION:LinkedIn Marketing API 202307 stops working on 2024-12-16. Head
+ er Linkedin-Version: 202307 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202401@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250122
+DTEND;VALUE=DATE:20250123
+SUMMARY:LinkedIn Marketing API 202401 sunset
+DESCRIPTION:LinkedIn Marketing API 202401 stops working on 2025-01-22. Head
+ er Linkedin-Version: 202401 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202402@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250218
+DTEND;VALUE=DATE:20250219
+SUMMARY:LinkedIn Marketing API 202402 sunset
+DESCRIPTION:LinkedIn Marketing API 202402 stops working on 2025-02-18. Head
+ er Linkedin-Version: 202402 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202403@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250317
+DTEND;VALUE=DATE:20250318
+SUMMARY:LinkedIn Marketing API 202403 sunset
+DESCRIPTION:LinkedIn Marketing API 202403 stops working on 2025-03-17. Head
+ er Linkedin-Version: 202403 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202404@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250415
+DTEND;VALUE=DATE:20250416
+SUMMARY:LinkedIn Marketing API 202404 sunset
+DESCRIPTION:LinkedIn Marketing API 202404 stops working on 2025-04-15. Head
+ er Linkedin-Version: 202404 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202405@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250515
+DTEND;VALUE=DATE:20250516
+SUMMARY:LinkedIn Marketing API 202405 sunset
+DESCRIPTION:LinkedIn Marketing API 202405 stops working on 2025-05-15. Head
+ er Linkedin-Version: 202405 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202406@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250616
+DTEND;VALUE=DATE:20250617
+SUMMARY:LinkedIn Marketing API 202406 sunset
+DESCRIPTION:LinkedIn Marketing API 202406 stops working on 2025-06-16. Head
+ er Linkedin-Version: 202406 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202407@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250722
+DTEND;VALUE=DATE:20250723
+SUMMARY:LinkedIn Marketing API 202407 sunset
+DESCRIPTION:LinkedIn Marketing API 202407 stops working on 2025-07-22. Head
+ er Linkedin-Version: 202407 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202408@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250818
+DTEND;VALUE=DATE:20250819
+SUMMARY:LinkedIn Marketing API 202408 sunset
+DESCRIPTION:LinkedIn Marketing API 202408 stops working on 2025-08-18. Head
+ er Linkedin-Version: 202408 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202409@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20250915
+DTEND;VALUE=DATE:20250916
+SUMMARY:LinkedIn Marketing API 202409 sunset
+DESCRIPTION:LinkedIn Marketing API 202409 stops working on 2025-09-15. Head
+ er Linkedin-Version: 202409 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202410@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251015
+DTEND;VALUE=DATE:20251016
+SUMMARY:LinkedIn Marketing API 202410 sunset
+DESCRIPTION:LinkedIn Marketing API 202410 stops working on 2025-10-15. Head
+ er Linkedin-Version: 202410 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202411@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20251117
+DTEND;VALUE=DATE:20251118
+SUMMARY:LinkedIn Marketing API 202411 sunset
+DESCRIPTION:LinkedIn Marketing API 202411 stops working on 2025-11-17. Head
+ er Linkedin-Version: 202411 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202501@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260115
+DTEND;VALUE=DATE:20260116
+SUMMARY:LinkedIn Marketing API 202501 sunset
+DESCRIPTION:LinkedIn Marketing API 202501 stops working on 2026-01-15. Head
+ er Linkedin-Version: 202501 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202502@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260216
+DTEND;VALUE=DATE:20260217
+SUMMARY:LinkedIn Marketing API 202502 sunset
+DESCRIPTION:LinkedIn Marketing API 202502 stops working on 2026-02-16. Head
+ er Linkedin-Version: 202502 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202503@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260316
+DTEND;VALUE=DATE:20260317
+SUMMARY:LinkedIn Marketing API 202503 sunset
+DESCRIPTION:LinkedIn Marketing API 202503 stops working on 2026-03-16. Head
+ er Linkedin-Version: 202503 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202504@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:LinkedIn Marketing API 202504 sunset
+DESCRIPTION:LinkedIn Marketing API 202504 stops working on 2026-04-15. Head
+ er Linkedin-Version: 202504 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2025-04@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260416
+DTEND;VALUE=DATE:20260417
+SUMMARY:Shopify Admin & Storefront API 2025-04 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2025-04 stops working on 2026-04
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202505@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:LinkedIn Marketing API 202505 sunset
+DESCRIPTION:LinkedIn Marketing API 202505 stops working on 2026-05-15. Head
+ er Linkedin-Version: 202505 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202506@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:LinkedIn Marketing API 202506 sunset
+DESCRIPTION:LinkedIn Marketing API 202506 stops working on 2026-06-15. Head
+ er Linkedin-Version: 202506 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202507@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260715
+DTEND;VALUE=DATE:20260716
+SUMMARY:LinkedIn Marketing API 202507 sunset
+DESCRIPTION:LinkedIn Marketing API 202507 stops working on 2026-07-15. Head
+ er Linkedin-Version: 202507 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2025-07@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260716
+DTEND;VALUE=DATE:20260717
+SUMMARY:Shopify Admin & Storefront API 2025-07 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2025-07 stops working on 2026-07
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202508@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260817
+DTEND;VALUE=DATE:20260818
+SUMMARY:LinkedIn Marketing API 202508 sunset
+DESCRIPTION:LinkedIn Marketing API 202508 stops working on 2026-08-17. Head
+ er Linkedin-Version: 202508 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202509@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:LinkedIn Marketing API 202509 sunset
+DESCRIPTION:LinkedIn Marketing API 202509 stops working on 2026-09-15. Head
+ er Linkedin-Version: 202509 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202510@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:LinkedIn Marketing API 202510 sunset
+DESCRIPTION:LinkedIn Marketing API 202510 stops working on 2026-10-15. Head
+ er Linkedin-Version: 202510 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2025-10@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:Shopify Admin & Storefront API 2025-10 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2025-10 stops working on 2026-10
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202511@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:LinkedIn Marketing API 202511 sunset
+DESCRIPTION:LinkedIn Marketing API 202511 stops working on 2026-11-16. Head
+ er Linkedin-Version: 202511 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202601@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:LinkedIn Marketing API 202601 sunset
+DESCRIPTION:LinkedIn Marketing API 202601 stops working on 2027-01-15. Head
+ er Linkedin-Version: 202601 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2026-01@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Shopify Admin & Storefront API 2026-01 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2026-01 stops working on 2027-01
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-google-ads-api-v23@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Google Ads API v23 sunset (some day this month)
+DESCRIPTION:Google Ads API v23 stops working on 2027-02-01 or any day of th
+ at month. Tentative: any day of that month Source: https://developers.goog
+ le.com/google-ads/api/docs/sunset-dates
+URL:https://developers.google.com/google-ads/api/docs/sunset-dates
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202602@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:LinkedIn Marketing API 202602 sunset
+DESCRIPTION:LinkedIn Marketing API 202602 stops working on 2027-02-15. Head
+ er Linkedin-Version: 202602 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202603@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:LinkedIn Marketing API 202603 sunset
+DESCRIPTION:LinkedIn Marketing API 202603 stops working on 2027-03-16. Head
+ er Linkedin-Version: 202603 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202604@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:LinkedIn Marketing API 202604 sunset
+DESCRIPTION:LinkedIn Marketing API 202604 stops working on 2027-04-15. Head
+ er Linkedin-Version: 202604 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2026-04@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Shopify Admin & Storefront API 2026-04 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2026-04 stops working on 2027-04
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-google-ads-api-v24@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:Google Ads API v24 sunset (some day this month)
+DESCRIPTION:Google Ads API v24 stops working on 2027-05-01 or any day of th
+ at month. Tentative: any day of that month Source: https://developers.goog
+ le.com/google-ads/api/docs/sunset-dates
+URL:https://developers.google.com/google-ads/api/docs/sunset-dates
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202605@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:LinkedIn Marketing API 202605 sunset
+DESCRIPTION:LinkedIn Marketing API 202605 stops working on 2027-05-15. Head
+ er Linkedin-Version: 202605 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202606@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:LinkedIn Marketing API 202606 sunset
+DESCRIPTION:LinkedIn Marketing API 202606 stops working on 2027-06-15. Head
+ er Linkedin-Version: 202606 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202607@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:LinkedIn Marketing API 202607 sunset
+DESCRIPTION:LinkedIn Marketing API 202607 stops working on 2027-07-15. Head
+ er Linkedin-Version: 202607 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2026-07@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+SUMMARY:Shopify Admin & Storefront API 2026-07 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2026-07 stops working on 2027-07
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-google-ads-api-v25@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:Google Ads API v25 sunset (some day this month)
+DESCRIPTION:Google Ads API v25 stops working on 2027-08-01 or any day of th
+ at month. Tentative: any day of that month Source: https://developers.goog
+ le.com/google-ads/api/docs/sunset-dates
+URL:https://developers.google.com/google-ads/api/docs/sunset-dates
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202608@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:LinkedIn Marketing API 202608 sunset
+DESCRIPTION:LinkedIn Marketing API 202608 stops working on 2027-08-17. Head
+ er Linkedin-Version: 202608 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202609@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:LinkedIn Marketing API 202609 sunset
+DESCRIPTION:LinkedIn Marketing API 202609 stops working on 2027-09-15. Head
+ er Linkedin-Version: 202609 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202610@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:LinkedIn Marketing API 202610 sunset
+DESCRIPTION:LinkedIn Marketing API 202610 stops working on 2027-10-15. Head
+ er Linkedin-Version: 202610 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2026-10@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Shopify Admin & Storefront API 2026-10 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2026-10 stops working on 2027-10
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:google-google-ads-api-v26@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Google Ads API v26 sunset (some day this month)
+DESCRIPTION:Google Ads API v26 stops working on 2027-11-01 or any day of th
+ at month. Tentative: any day of that month Source: https://developers.goog
+ le.com/google-ads/api/docs/sunset-dates
+URL:https://developers.google.com/google-ads/api/docs/sunset-dates
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:linkedin-linkedin-marketing-api-202611@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271116
+DTEND;VALUE=DATE:20271117
+SUMMARY:LinkedIn Marketing API 202611 sunset
+DESCRIPTION:LinkedIn Marketing API 202611 stops working on 2027-11-16. Head
+ er Linkedin-Version: 202611 Source: https://learn.microsoft.com/en-us/link
+ edin/marketing/integrations/migrations
+URL:https://learn.microsoft.com/en-us/linkedin/marketing/integrations/migra
+ tions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:shopify-shopify-admin-&-storefront-api-2027-01@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280116
+DTEND;VALUE=DATE:20280117
+SUMMARY:Shopify Admin & Storefront API 2027-01 sunset
+DESCRIPTION:Shopify Admin & Storefront API 2027-01 stops working on 2028-01
+ -16. After this date Shopify silently falls forward to the oldest supporte
+ d version Source: https://shopify.dev/docs/api/usage/versioning
+URL:https://shopify.dev/docs/api/usage/versioning
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:github-github-rest-api-2022-11-28@api-sunset-calendar
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20280310
+DTEND;VALUE=DATE:20280311
+SUMMARY:GitHub REST API 2022-11-28 sunset
+DESCRIPTION:GitHub REST API 2022-11-28 stops working on 2028-03-10. Header 
+ X-GitHub-Api-Version: 2022-11-28 Source: https://docs.github.com/en/rest/a
+ bout-the-rest-api/api-versions
+URL:https://docs.github.com/en/rest/about-the-rest-api/api-versions
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
