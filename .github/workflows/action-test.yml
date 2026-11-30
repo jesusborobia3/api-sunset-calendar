@@ -3,7 +3,7 @@ name: Test the sunset-check action
 # Runs the action from this repo on the sample repos used by the tests.
 on:
   push:
-    paths: ["action.yml", "asc/check.py", "tests/sample_repos/**"]
+    paths: ["action.yml", "asc/check.py", "tests/sample_repos/**", ".github/workflows/action-test.yml"]
   pull_request:
 
 jobs:
