@@ -23,7 +23,11 @@ SKIP_EXT = {".png", ".jpg", ".jpeg", ".gif", ".ico", ".pdf", ".zip", ".gz", ".ta
             ".map", ".svg", ".webp", ".so", ".dll", ".exe", ".jar", ".class", ".pyc"}
 MAX_BYTES = 1_000_000
 
-# (source_id, regex, context): the first group is the version. When `context`
+SHOPIFY_MONTHS = {"January": "01", "April": "04", "July": "07", "October": "10"}
+SHOPIFY_SDK = re.compile(r"""\bapiVersion['"]?\s*:\s*ApiVersion\.(January|April|July|October)([0-9]{2})\b""")
+
+# (source_id, regex, context): the first group is the version, except for
+# Shopify SDK enums, which split the month and year. When `context`
 # is set, the pattern only counts in files that also contain that word, so a
 # bare `api_version = "2025-04"` is only read as Shopify inside Shopify code.
 I = re.I
@@ -32,6 +36,7 @@ PATTERNS = [
     ("shopify", re.compile(r"/api/(\d{4}-\d{2})/graphql\.json"), None),
     ("shopify", re.compile(r"SHOPIFY_API_VERSION['\"]?\s*[:=]\s*['\"](\d{4}-\d{2})['\"]", I), None),
     ("shopify", re.compile(r"api_?version['\"]?\s*[:=]\s*['\"](\d{4}-\d{2})['\"]", I), "shopify"),
+    ("shopify", SHOPIFY_SDK, "shopify"),
     ("linkedin", re.compile(r"LinkedIn-Version['\"]?\s*[:,=]\s*['\"]?(\d{6})\b", I), None),
     ("github", re.compile(r"X-GitHub-Api-Version['\"]?\s*[:,=]\s*['\"]?(\d{4}-\d{2}-\d{2})\b", I), None),
     ("google_ads", re.compile(r"googleads\.googleapis\.com/v(\d+)\b"), None),
@@ -91,6 +96,8 @@ def scan(root, exclude=()):
                     lines = [0] + [i + 1 for i, c in enumerate(text) if c == "\n"]
                 line = bisect.bisect_right(lines, m.start())
                 version = m.group(1)
+                if rx is SHOPIFY_SDK:
+                    version = f"20{m.group(2)}-{SHOPIFY_MONTHS[version]}"
                 if sid in V_PREFIX:
                     version = "v" + version
                 found.append({"source_id": sid, "version": version, "file": rel,

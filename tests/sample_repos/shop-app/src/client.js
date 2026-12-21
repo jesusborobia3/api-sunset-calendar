@@ -5,3 +5,4 @@ fetch("https://api.linkedin.com/rest/adAccounts", {
   headers: { "LinkedIn-Version": "202601", "X-Restli-Protocol-Version": "2.0.0" },
 });
 fetch("https://api.github.com/repos/o/r", { headers: { "X-GitHub-Api-Version": "2022-11-28" } });
+const client = shopifyApi({ apiVersion: ApiVersion.April26 });

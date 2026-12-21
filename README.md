@@ -70,7 +70,7 @@ What it recognises:
 
 | API | Patterns |
 |---|---|
-| Shopify | `/admin/api/2025-07/`, `/api/2025-07/graphql.json`, `SHOPIFY_API_VERSION = "2025-07"`, and `api_version = "2025-07"` in files that mention Shopify |
+| Shopify | `/admin/api/2025-07/`, `/api/2025-07/graphql.json`, `SHOPIFY_API_VERSION = "2025-07"`. In files that mention Shopify: `api_version = "2025-07"` or `apiVersion: ApiVersion.July25`. |
 | LinkedIn | `LinkedIn-Version: 202601` header |
 | GitHub REST | `X-GitHub-Api-Version: 2022-11-28` header |
 | Google Ads | `googleads.googleapis.com/v23`, `google.ads.googleads.v23`, `version="v23"` in files that mention googleads |
