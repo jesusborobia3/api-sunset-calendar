@@ -4,8 +4,10 @@ site/index.html      upcoming sunsets, filter by API, past ones on demand, metho
 site/calendar.ics    every API
 site/ics/<slug>.ics  one feed per API
 site/feed.xml        RSS: one item each time a sunset date appears or changes
+site/versions.csv    one row per version, with all fields from versions.json
 site/data/           versions.json and status.json, as published
 """
+import csv
 import json
 import re
 import shutil
@@ -148,7 +150,8 @@ Outlook: Add calendar → Subscribe from web. Apple Calendar: File → New Calen
 <li>The RSS feed gets one item each time a sunset date first appears or changes.</li>
 <li>The official page always wins: every row links to it with the date it was read.</li>
 </ul>
-<p class="muted">Code MIT, data CC0. Missing an API? <a href="{REPO}/issues">Open an issue</a> or add a parser.
+<p class="muted"><a href="versions.csv">Download all versions (CSV)</a>.
+Code MIT, data CC0. Missing an API? <a href="{REPO}/issues">Open an issue</a> or add a parser.
 Built {escape(today.isoformat())}.</p>
 <script>{JS}</script>
 </body></html>
@@ -190,6 +193,12 @@ def build(root=".", today=None):
     (site / "data").mkdir()
     (site / "index.html").write_text(render_index(entries, status, today))
     (site / "feed.xml").write_text(render_rss(entries))
+    with (site / "versions.csv").open("w", encoding="utf-8", newline="") as f:
+        if entries:
+            fields = sorted({key for entry in entries for key in entry})
+            writer = csv.DictWriter(f, fieldnames=fields)
+            writer.writeheader()
+            writer.writerows(entries)
     (site / "calendar.ics").write_text(ics.render(entries), newline="")
     for a in apis(entries):
         sub = [e for e in entries if e["api"] == a]
