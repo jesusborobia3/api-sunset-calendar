@@ -154,6 +154,7 @@ Outlook: Add calendar → Subscribe from web. Apple Calendar: File → New Calen
 Code MIT, data CC0. Missing an API? <a href="{REPO}/issues">Open an issue</a> or add a parser.
 Built {escape(today.isoformat())}.</p>
 <script>{JS}</script>
+<script data-goatcounter="https://jesusbs14.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body></html>
 """
 
